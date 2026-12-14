@@ -1,0 +1,11 @@
+/*
+ * The picker under a time box of the call-offer form. It sits in the page's flow, under its box,
+ * and pushes what follows down: no pop-up, no floating position.
+ */
+
+.panel {
+  padding: var(--space-3);
+  border: var(--border-hairline) solid var(--color-border);
+  border-radius: var(--radius-md);
+  background: var(--color-surface-quiet);
+}

@@ -1,0 +1,72 @@
+/*
+ * Switch: the Founder OS's 36 by 20 pill. Off is grey with the knob on the left; on is black
+ * with the knob on the right. The label row is at least 44px tall on touch.
+ */
+
+.switch {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
+
+.row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-3);
+  min-height: var(--target-min);
+  cursor: pointer;
+}
+
+.label {
+  min-width: 0;
+  font-size: var(--font-size-md);
+  font-weight: var(--font-weight-semibold);
+}
+
+.hint {
+  /* Keeps the hint clear of the switch at the right of the row above. */
+  padding-inline-end: calc(var(--space-9) + var(--space-3));
+  color: var(--color-text-muted);
+  font-size: var(--font-size-xs);
+}
+
+.input {
+  position: relative;
+  flex: none;
+  width: var(--space-9);
+  height: var(--space-5);
+  margin: 0;
+  border: 0;
+  border-radius: var(--radius-pill);
+  background: var(--color-border-strong);
+  cursor: pointer;
+  transition: background var(--duration-fast);
+  appearance: none;
+}
+
+.input::after {
+  content: '';
+  position: absolute;
+  top: 2px;
+  left: 2px;
+  width: var(--space-4);
+  height: var(--space-4);
+  border-radius: var(--radius-pill);
+  background: var(--color-surface);
+  box-shadow: var(--shadow-knob);
+  transition: transform var(--duration-fast);
+}
+
+.input:checked {
+  background: var(--color-primary);
+}
+
+.input:checked::after {
+  transform: translateX(var(--space-4));
+}
+
+.input:disabled {
+  opacity: var(--opacity-disabled);
+  cursor: not-allowed;
+}

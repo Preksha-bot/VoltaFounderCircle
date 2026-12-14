@@ -1,0 +1,13 @@
+/*
+ * PROTOTYPE ONLY. The locked frame an email's HTML body is shown in: as wide as its card and
+ * tall enough to read an email without the page growing with it.
+ */
+
+.frame {
+  display: block;
+  width: 100%;
+  height: 60dvh;
+  border: var(--border-hairline) solid var(--color-border);
+  border-radius: var(--radius-md);
+  background: var(--color-surface);
+}

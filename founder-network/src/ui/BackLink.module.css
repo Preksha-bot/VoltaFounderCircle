@@ -1,0 +1,19 @@
+/*
+ * BackLink: 13px, muted, no underline until hovered.
+ */
+
+.back {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-1h);
+  min-height: var(--target-min);
+  color: var(--color-text-muted);
+  font-size: var(--font-size-sm);
+  font-weight: var(--font-weight-regular);
+  text-decoration: none;
+}
+
+.back:hover {
+  color: var(--color-text);
+  text-decoration: underline;
+}

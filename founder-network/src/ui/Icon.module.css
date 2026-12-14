@@ -1,0 +1,9 @@
+/*
+ * Icon: never shrinks inside a flex row, and sits on the text line.
+ */
+
+.icon {
+  display: inline-block;
+  flex: none;
+  vertical-align: -0.15em;
+}

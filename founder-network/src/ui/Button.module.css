@@ -1,0 +1,103 @@
+/*
+ * Button and LinkButton. Heights are the Founder OS's on a mouse-driven screen and at least
+ * 44px on touch (see --target-min in globals.css). A long label wraps instead of overflowing.
+ */
+
+.button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-2);
+  min-width: var(--target-min);
+  min-height: max(var(--control-height-md), var(--target-min));
+  padding: var(--space-1) var(--space-3h);
+  border: var(--border-hairline) solid transparent;
+  border-radius: var(--radius-md);
+  background: transparent;
+  color: var(--color-text);
+  font-size: var(--font-size-md);
+  font-weight: var(--font-weight-medium);
+  line-height: var(--line-height-tight);
+  text-align: center;
+  text-decoration: none;
+  cursor: pointer;
+  transition:
+    background var(--duration-fast),
+    border-color var(--duration-fast),
+    opacity var(--duration-fast);
+}
+
+.button:disabled {
+  opacity: var(--opacity-disabled);
+  cursor: not-allowed;
+}
+
+/* Sizes */
+
+.sm {
+  min-height: max(var(--control-height-sm), var(--target-min));
+  padding-inline: var(--space-3);
+  border-radius: var(--radius-sm);
+  font-size: var(--font-size-sm);
+}
+
+.xs {
+  gap: var(--space-1h);
+  min-height: max(var(--control-height-xs), var(--target-min));
+  padding-inline: var(--space-2h);
+  border-radius: var(--radius-sm);
+  font-size: var(--font-size-xs);
+}
+
+.fullWidth {
+  width: 100%;
+}
+
+/* Looks */
+
+.primary {
+  background: var(--color-primary);
+  color: var(--color-on-primary);
+}
+
+.primary:hover:not(:disabled) {
+  background: var(--color-primary-hover);
+}
+
+.secondary {
+  border-color: var(--color-border);
+  background: var(--color-surface);
+  box-shadow: var(--shadow-sm);
+}
+
+.secondary:hover:not(:disabled),
+.quiet:hover:not(:disabled) {
+  background: var(--color-surface-soft);
+}
+
+.danger {
+  border-color: var(--color-danger-border);
+  background: var(--color-surface);
+  color: var(--color-danger);
+}
+
+.danger:hover:not(:disabled) {
+  background: var(--color-danger-surface);
+}
+
+.link {
+  min-width: 0;
+  min-height: var(--target-min);
+  padding: 0;
+  border: 0;
+  border-radius: var(--radius-xs);
+  font-size: inherit;
+  text-align: start;
+  text-decoration: underline;
+  text-decoration-color: var(--color-border-strong);
+  text-underline-offset: 3px;
+}
+
+.link:hover:not(:disabled) {
+  text-decoration-color: var(--color-text);
+}

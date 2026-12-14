@@ -1,0 +1,9 @@
+/*
+ * The blocker question's own line. It reads as one of the host form's field labels, so it takes
+ * the same size and weight as a label in the UI kit's Field.
+ */
+
+.question {
+  font-size: var(--font-size-md);
+  font-weight: var(--font-weight-semibold);
+}

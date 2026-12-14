@@ -1,0 +1,22 @@
+/*
+ * PageContainer: centred, with the Founder OS's page padding (tighter on a narrow screen).
+ */
+
+.page {
+  width: 100%;
+  margin-inline: auto;
+  padding: var(--layout-page-padding-top) var(--layout-page-padding-inline)
+    var(--layout-page-padding-bottom);
+}
+
+.default {
+  max-width: var(--layout-page);
+}
+
+.narrow {
+  max-width: var(--layout-page-narrow);
+}
+
+.wide {
+  max-width: var(--layout-page-wide);
+}

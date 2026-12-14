@@ -1,0 +1,23 @@
+/*
+ * InlineMessage: 12px, muted unless a tone says otherwise.
+ */
+
+.message {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--space-1h);
+  color: var(--color-text-muted);
+  font-size: var(--font-size-xs);
+}
+
+.success {
+  color: var(--color-success);
+}
+
+.warning {
+  color: var(--color-warning-text);
+}
+
+.error {
+  color: var(--color-danger-text);
+}

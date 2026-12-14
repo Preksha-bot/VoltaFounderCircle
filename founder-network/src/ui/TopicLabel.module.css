@@ -1,0 +1,18 @@
+/*
+ * TopicLabel: inherits the surrounding text style; only the separator is toned down. The strong
+ * look is a card's topic line (30 Nov): a step bigger than the meta lines, and bold.
+ */
+
+.topic {
+  overflow-wrap: break-word;
+}
+
+.strong {
+  color: var(--color-text);
+  font-size: var(--font-size-md);
+  font-weight: var(--font-weight-semibold);
+}
+
+.separator {
+  color: var(--color-text-muted);
+}

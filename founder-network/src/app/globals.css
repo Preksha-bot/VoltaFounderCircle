@@ -1,0 +1,303 @@
+/*
+ * Design tokens, reset and base element styles for the Founders Circle prototype.
+ *
+ * The values follow the look of the earlier stand-in Founder OS (spec 09, Part B): neutral greys,
+ * hairline borders, black primary buttons, small type. Every CSS Module in the app uses these
+ * custom properties and nothing page-specific lives here. Light theme only.
+ *
+ * Breakpoints cannot be custom properties. The two in use are 760px (the sidebar becomes a
+ * drawer, rows start to sit side by side) and 900px. Modules are written mobile-first and add
+ * `@media (min-width: 760px)` for the wider layout.
+ *
+ * Three values differ from spec 09 on purpose, for legibility:
+ *   --color-text-faint   #737373, not #8f8f8f, so tertiary text reaches 4.5:1 on white.
+ *   --color-danger-text  #b91c1c, added so red text also reaches 4.5:1 on the red surface.
+ *   font sizes           the same pixel sizes, written in rem so they follow the reader's setting.
+ */
+
+:root {
+  /* Colour: surfaces */
+  --color-surface: #ffffff; /* main pane, cards, inputs */
+  --color-surface-quiet: #fafafa; /* body, sidebar, quiet panels */
+  --color-surface-soft: #f5f5f5; /* hover, tab strip, static chips */
+  --color-surface-hover: #f0f0f0; /* menu item hover */
+  --color-surface-active: #ededed; /* current menu item */
+
+  /* Colour: text */
+  --color-text: #0a0a0a;
+  --color-text-soft: #404040; /* body copy inside notes and cards */
+  --color-text-muted: #6b6b6b; /* secondary text */
+  --color-text-faint: #737373; /* tertiary text, tiny labels, placeholders */
+
+  /* Colour: borders */
+  --color-border: #e5e5e5; /* hairlines */
+  --color-border-strong: #d4d4d4; /* dashed borders, radio rings, link underlines */
+  --color-border-hover: #a3a3a3; /* hovered or focused control */
+
+  /* Colour: brand. The Founder OS's accent is near-black. */
+  --color-primary: #171717;
+  --color-primary-hover: #2e2e2e;
+  --color-on-primary: #fafafa;
+
+  /* Colour: focus */
+  --color-focus: #171717; /* the 2px outline on anything focused by keyboard */
+  --color-focus-ring: rgba(23, 23, 23, 0.16); /* the soft 3px ring added on inputs */
+
+  /* Colour: states */
+  --color-danger: #dc2626;
+  --color-danger-text: #b91c1c;
+  --color-danger-surface: #fef2f2;
+  --color-danger-border: #fecaca;
+  --color-warning: #f59e0b;
+  --color-warning-text: #854d0e;
+  --color-warning-icon: #b45309;
+  --color-warning-surface: #fefce8;
+  --color-warning-border: #fde68a;
+  --color-success: #15803d;
+  --color-success-text: #14532d;
+  --color-success-surface: #f0fdf4;
+  --color-success-border: #bbf7d0;
+  --color-info-surface: #eff6ff; /* the "pending" box */
+  --color-info-border: #bfdbfe;
+
+  /* Type. A system stack: "Inter" is used when the reader has it, and nothing is downloaded. */
+  --font-sans:
+    'Inter', ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial,
+    sans-serif;
+  --font-mono: ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace;
+
+  --font-size-2xs: 0.6875rem; /* 11px: tiny labels, badges */
+  --font-size-xs: 0.75rem; /* 12px: hints, meta lines */
+  --font-size-sm: 0.8125rem; /* 13px: small text, tabs, notes */
+  --font-size-md: 0.875rem; /* 14px: body */
+  --font-size-lg: 0.9375rem; /* 15px: section titles, blocker text */
+  --font-size-xl: 1rem; /* 16px: card titles */
+  --font-size-2xl: 1.0625rem; /* 17px: an opened blocker's text */
+  --font-size-title: 1.5rem; /* 24px: page titles */
+  --font-size-stat: 1.625rem; /* 26px: stat tile values */
+  --font-size-control: 1rem; /* text typed into a field; see the desktop rule below */
+
+  --font-weight-regular: 400;
+  --font-weight-medium: 500;
+  --font-weight-semibold: 600;
+  --font-weight-bold: 700;
+
+  --line-height-body: 1.5;
+  --line-height-tight: 1.3;
+  --line-height-title: 1.2;
+
+  --letter-spacing-title: -0.02em;
+  --letter-spacing-label: 0.04em;
+
+  /* Spacing. Whole steps are 4px apart; an "h" step sits half a step above its number. */
+  --space-1: 4px;
+  --space-1h: 6px;
+  --space-2: 8px;
+  --space-2h: 10px;
+  --space-3: 12px;
+  --space-3h: 14px;
+  --space-4: 16px;
+  --space-5: 20px;
+  --space-6: 24px;
+  --space-7: 28px;
+  --space-9: 36px;
+
+  /* Radii */
+  --radius-xs: 4px;
+  --radius-sm: 6px;
+  --radius-md: 8px;
+  --radius-lg: 10px;
+  --radius-xl: 12px;
+  --radius-pill: 999px;
+
+  /* Shadows */
+  --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.05); /* cards, inputs, outline buttons */
+  --shadow-lg:
+    0 10px 38px -10px rgba(0, 0, 0, 0.28), 0 10px 20px -15px rgba(0, 0, 0, 0.2); /* menus */
+  --shadow-knob: 0 1px 2px rgba(0, 0, 0, 0.25); /* the switch's knob */
+
+  /* Layout widths */
+  --layout-page: 880px;
+  --layout-page-narrow: 688px;
+  --layout-page-wide: 1080px;
+  --layout-confirm: 440px; /* the bare no-login Confirm pages */
+  --layout-sidebar: 208px;
+  --layout-sidebar-drawer: 232px;
+  --layout-topbar: 48px;
+  --layout-page-padding-inline: var(--space-4);
+  --layout-page-padding-top: var(--space-5);
+  --layout-page-padding-bottom: 120px;
+
+  /* Controls. Heights are the Founder OS's; --target-min lifts every control to 44px on touch. */
+  --control-height-md: 36px;
+  --control-height-sm: 32px;
+  --control-height-xs: 28px;
+  --control-height-input: 38px;
+  --control-height-tab: 30px;
+  --control-height-textarea: 72px;
+  --target-min: 44px;
+
+  --border-hairline: 1px;
+  --opacity-disabled: 0.45;
+  --duration-fast: 0.12s;
+}
+
+/*
+ * A wide screen driven by a mouse: controls take the Founder OS's compact heights, typed text
+ * drops to body size, and the page gets its roomier padding. Phones, tablets and any narrow
+ * window keep the 44px targets and the 16px field text (which also stops iOS zooming on focus).
+ */
+@media (min-width: 760px) {
+  :root {
+    --layout-page-padding-inline: var(--space-6);
+    --layout-page-padding-top: var(--space-7);
+  }
+}
+
+@media (min-width: 760px) and (hover: hover) and (pointer: fine) {
+  :root {
+    --target-min: 0px;
+    --font-size-control: var(--font-size-md);
+  }
+}
+
+/* Reset */
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+* {
+  margin: 0;
+}
+
+html {
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
+}
+
+body {
+  min-height: 100dvh;
+  background: var(--color-surface-quiet);
+  color: var(--color-text);
+  font-family: var(--font-sans);
+  font-size: var(--font-size-md);
+  line-height: var(--line-height-body);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+img,
+picture,
+video,
+canvas {
+  display: block;
+  max-width: 100%;
+}
+
+button,
+input,
+textarea,
+select {
+  font: inherit;
+  color: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+button:disabled {
+  cursor: not-allowed;
+}
+
+[hidden] {
+  display: none !important;
+}
+
+/* Base elements */
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+p,
+li,
+dt,
+dd {
+  /* Founders paste links and long words; nothing may push a 360px screen sideways. */
+  overflow-wrap: break-word;
+}
+
+h1 {
+  font-size: var(--font-size-title);
+  font-weight: var(--font-weight-bold);
+  line-height: var(--line-height-title);
+  letter-spacing: var(--letter-spacing-title);
+}
+
+h2 {
+  font-size: var(--font-size-xl);
+  font-weight: var(--font-weight-semibold);
+  line-height: var(--line-height-tight);
+}
+
+h3 {
+  font-size: var(--font-size-lg);
+  font-weight: var(--font-weight-semibold);
+  line-height: var(--line-height-tight);
+}
+
+h4,
+h5,
+h6 {
+  font-size: var(--font-size-md);
+  font-weight: var(--font-weight-semibold);
+  line-height: var(--line-height-tight);
+}
+
+a {
+  color: inherit;
+  font-weight: var(--font-weight-medium);
+  text-decoration: underline;
+  text-decoration-color: var(--color-border-strong);
+  text-underline-offset: 3px;
+}
+
+a:hover {
+  text-decoration-color: var(--color-text);
+}
+
+/*
+ * A list whose bullets a component removes keeps its list role for screen readers.
+ * `:where` keeps this rule weaker than any class, so a module can still pad the list.
+ */
+:where(ul[role='list'], ol[role='list']) {
+  padding: 0;
+  list-style: none;
+}
+
+:focus-visible {
+  outline: 2px solid var(--color-focus);
+  outline-offset: 2px;
+}
+
+::placeholder {
+  color: var(--color-text-faint);
+  opacity: 1;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

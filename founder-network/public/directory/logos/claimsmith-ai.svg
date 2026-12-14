@@ -1,0 +1,6 @@
+<!-- PROTOTYPE ONLY: a made-up logo for the Founder directory sample data. No real company. -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <rect width="64" height="64" rx="14" fill="#8a3b2e"/>
+  <path d="M32 7l20 7v15c0 13-8 22-20 28C20 51 12 42 12 29V14z" fill="#f0a48f" opacity="0.4"/>
+  <text x="32" y="40" text-anchor="middle" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="19" font-weight="700" fill="#ffffff">CA</text>
+</svg>

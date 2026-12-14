@@ -1,0 +1,45 @@
+{
+  "name": "founder-network",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Founder network (on screen: Founders Circle) for Volta's Founder OS, with a stand-in OS and made-up data for running it locally.",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "dev": "next dev -p 4330",
+    "build": "next build",
+    "start": "next start -p 4330",
+    "typecheck": "next typegen && tsc --noEmit",
+    "lint": "eslint . --max-warnings 0",
+    "format": "prettier --write .",
+    "format:check": "prettier --check .",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "db:reset": "tsx --conditions=react-server scripts/db-reset.ts",
+    "job": "tsx --conditions=react-server scripts/run-job.ts",
+    "launch-companies": "tsx --conditions=react-server scripts/switch-on-launch-companies.ts",
+    "launch-topics": "tsx --conditions=react-server scripts/load-starting-topics.ts",
+    "check": "npm run typecheck && npm run lint && npm run format:check && npm test && npm run build"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "1.8.0",
+    "@electric-sql/pglite": "0.5.17",
+    "next": "16.4.6",
+    "react": "19.3.0",
+    "react-dom": "19.3.0",
+    "server-only": "^0.0.1",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "^24",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "eslint": "^9",
+    "eslint-config-next": "16.4.6",
+    "prettier": "^3.10.1",
+    "tsx": "^4",
+    "typescript": "~5.9.3",
+    "vitest": "^5.1.1"
+  }
+}

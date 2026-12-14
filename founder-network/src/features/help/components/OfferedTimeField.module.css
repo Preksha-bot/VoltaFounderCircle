@@ -1,0 +1,68 @@
+/*
+ * One time box of the call-offer form. It looks like the UI kit's text controls
+ * (`src/ui/Field.module.css`), but it is a button: a time is picked, not typed. The × that
+ * empties it sits inside the box, at the end.
+ */
+
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-1h);
+  min-width: 0;
+}
+
+.label {
+  font-size: var(--font-size-md);
+  font-weight: var(--font-weight-semibold);
+}
+
+.box {
+  display: flex;
+  align-items: stretch;
+  min-height: max(var(--control-height-input), var(--target-min));
+  border: var(--border-hairline) solid var(--color-border);
+  border-radius: var(--radius-md);
+  background: var(--color-surface);
+  box-shadow: var(--shadow-sm);
+}
+
+.box:hover {
+  border-color: var(--color-border-hover);
+}
+
+.trigger {
+  flex: 1;
+  min-width: 0;
+  padding: var(--space-2) var(--space-3);
+  border: 0;
+  border-radius: var(--radius-md);
+  background: transparent;
+  color: var(--color-text);
+  font-size: var(--font-size-control);
+  line-height: var(--line-height-body);
+  text-align: start;
+  cursor: pointer;
+}
+
+.placeholder {
+  color: var(--color-text-faint);
+}
+
+.clear {
+  flex: none;
+  min-width: max(var(--control-height-input), var(--target-min));
+  border: 0;
+  border-inline-start: var(--border-hairline) solid var(--color-border);
+  border-start-end-radius: var(--radius-md);
+  border-end-end-radius: var(--radius-md);
+  background: transparent;
+  color: var(--color-text-muted);
+  font-size: var(--font-size-xl);
+  line-height: var(--line-height-tight);
+  cursor: pointer;
+}
+
+.clear:hover {
+  background: var(--color-surface-soft);
+  color: var(--color-text);
+}

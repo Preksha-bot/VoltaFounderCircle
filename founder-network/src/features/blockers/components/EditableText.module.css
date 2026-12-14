@@ -1,0 +1,49 @@
+/*
+ * One part of a preview card that is edited in place (spec 02 A6.5): it reads as text until the
+ * founder taps it. The dashed border on hover and focus is the only sign that it can be tapped,
+ * with the card's own line "Tap any part to edit it."
+ */
+
+.text {
+  display: block;
+  width: 100%;
+  min-height: var(--target-min);
+  margin: 0;
+  padding: var(--space-1) var(--space-1h);
+  border: var(--border-hairline) dashed transparent;
+  border-radius: var(--radius-sm);
+  background: transparent;
+  color: var(--color-text);
+  font-family: inherit;
+  line-height: var(--line-height-body);
+  text-align: start;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  cursor: text;
+  transition:
+    background var(--duration-fast),
+    border-color var(--duration-fast);
+}
+
+.text:hover,
+.text:focus-visible {
+  border-color: var(--color-border-strong);
+  background: var(--color-surface-soft);
+}
+
+.text:disabled {
+  cursor: not-allowed;
+}
+
+.wording {
+  font-size: var(--font-size-lg);
+}
+
+.line {
+  color: var(--color-text-soft);
+  font-size: var(--font-size-md);
+}
+
+.prefix {
+  font-weight: var(--font-weight-medium);
+}

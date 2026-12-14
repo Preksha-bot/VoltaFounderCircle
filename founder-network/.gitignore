@@ -1,0 +1,27 @@
+# dependencies
+/node_modules
+
+# Next.js build output
+/.next/
+/out/
+/build
+*.tsbuildinfo
+next-env.d.ts
+
+# the local database (PGlite) and other local data
+/.data/
+
+# env files: keys and secrets never go to git. The example file is the one that does.
+.env*
+!.env.example
+
+# tests and logs
+/coverage
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# misc
+.DS_Store
+*.pem
+.vercel

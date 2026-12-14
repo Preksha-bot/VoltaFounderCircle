@@ -1,0 +1,179 @@
+/*
+ * The Founder directory (Preksha, 30 Nov): one row per company that opens its card in place,
+ * and the logos, photos and initials marks inside them. Tokens only, from src/app/globals.css.
+ */
+
+/* ---- One company: a row that is a button, and the card it opens ---------------------------- */
+
+.item {
+  min-width: 0;
+  border: var(--border-hairline) solid var(--color-border);
+  border-radius: var(--radius-lg);
+  background: var(--color-surface);
+  box-shadow: var(--shadow-sm);
+}
+
+/* The row is a heading holding a button (a disclosure): the heading adds no look of its own. */
+.heading {
+  margin: 0;
+  font-size: inherit;
+  font-weight: inherit;
+  line-height: inherit;
+  letter-spacing: normal;
+}
+
+.toggle {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  width: 100%;
+  min-height: max(var(--control-height-md), var(--target-min));
+  padding: var(--space-3) var(--space-4);
+  border: 0;
+  border-radius: var(--radius-lg);
+  background: transparent;
+  color: var(--color-text);
+  font: inherit;
+  text-align: start;
+  cursor: pointer;
+  transition: background-color var(--duration-fast);
+}
+
+.toggle:hover {
+  background: var(--color-surface-soft);
+}
+
+.toggle[aria-expanded='true'] {
+  border-end-start-radius: 0;
+  border-end-end-radius: 0;
+}
+
+.names {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  gap: var(--space-1);
+  min-width: 0;
+}
+
+.companyName {
+  font-size: var(--font-size-xl);
+  font-weight: var(--font-weight-semibold);
+  line-height: var(--line-height-tight);
+  overflow-wrap: anywhere;
+}
+
+.founderNames {
+  color: var(--color-text-muted);
+  font-size: var(--font-size-sm);
+  line-height: var(--line-height-tight);
+  overflow-wrap: anywhere;
+}
+
+/* A small chevron that points down when closed and up when open. Drawn, so it has no words. */
+.chevron {
+  flex: none;
+  width: var(--space-2);
+  height: var(--space-2);
+  margin-inline-end: var(--space-1);
+  border-right: calc(var(--border-hairline) * 2) solid var(--color-text-muted);
+  border-bottom: calc(var(--border-hairline) * 2) solid var(--color-text-muted);
+  transform: translateY(calc(var(--space-1) * -0.5)) rotate(45deg);
+  transition: transform var(--duration-fast);
+}
+
+.toggle[aria-expanded='true'] .chevron {
+  transform: translateY(calc(var(--space-1) * 0.5)) rotate(-135deg);
+}
+
+.card {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3h);
+  padding: var(--space-4);
+  border-top: var(--border-hairline) solid var(--color-border);
+}
+
+.cardHeader {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  min-width: 0;
+}
+
+.cardTitle {
+  margin: 0;
+  min-width: 0;
+  font-size: var(--font-size-2xl);
+  font-weight: var(--font-weight-semibold);
+  line-height: var(--line-height-tight);
+  overflow-wrap: anywhere;
+}
+
+.description {
+  margin: 0;
+  color: var(--color-text-soft);
+  line-height: var(--line-height-body);
+}
+
+.website {
+  margin: 0;
+  overflow-wrap: anywhere;
+}
+
+.founders {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-3) var(--space-5);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.founder {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2h);
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+/* ---- Pictures: a logo or a photo, or the initials drawn in its place ------------------------ */
+
+.picture {
+  flex: none;
+  width: var(--space-9);
+  height: var(--space-9);
+  object-fit: contain;
+}
+
+.large {
+  width: calc(var(--space-6) * 2);
+  height: calc(var(--space-6) * 2);
+}
+
+.logoShape {
+  border-radius: var(--radius-md);
+}
+
+.avatarShape {
+  border-radius: var(--radius-pill);
+  object-fit: cover;
+}
+
+.mark {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border: var(--border-hairline) solid var(--color-border);
+  background: var(--color-surface-soft);
+  color: var(--color-text-muted);
+  font-size: var(--font-size-sm);
+  font-weight: var(--font-weight-semibold);
+  letter-spacing: var(--letter-spacing-label);
+  line-height: 1;
+}
+
+.large.mark {
+  font-size: var(--font-size-lg);
+}

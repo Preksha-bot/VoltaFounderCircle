@@ -1,0 +1,17 @@
+/*
+ * PROTOTYPE ONLY. The frame of the prototype's two own pages. They sit outside the stand-in OS
+ * shell, so each renders its own <main>: one white column on the page's quiet background.
+ */
+
+.page {
+  min-height: 100dvh;
+  background: var(--color-surface);
+}
+
+.label {
+  color: var(--color-text-faint);
+  font-size: var(--font-size-2xs);
+  font-weight: var(--font-weight-semibold);
+  letter-spacing: var(--letter-spacing-label);
+  text-transform: uppercase;
+}

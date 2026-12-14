@@ -1,0 +1,11 @@
+/*
+ * PROTOTYPE ONLY. A link written out in full. An address with a signed token in it is one long
+ * word, so it may break anywhere rather than push the page sideways.
+ */
+
+.link {
+  font-family: var(--font-mono);
+  font-size: var(--font-size-sm);
+  font-weight: var(--font-weight-regular);
+  overflow-wrap: anywhere;
+}

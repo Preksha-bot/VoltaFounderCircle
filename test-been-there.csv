@@ -1,0 +1,41 @@
+﻿founder_id,name,company,topic,topic_name,broad_topic,topic_in_starting_list,how_we_know,situation,month
+F01,Ana Lund,Plinthly,hiring,Hiring,Talent and team,yes,solved,Hiring a first developer on a small budget,2026-06
+F02,Theo Marchand,Plinthly,security-compliance,Security and compliance,Product and tech,no,solved,Getting through a privacy impact assessment,2026-05
+F02,Theo Marchand,Plinthly,tech-solutions,Technical solutions,Product and tech,no,replied,Moving patient data to Canadian-hosted servers,2026-10
+F03,Mira Kowalczyk,Brinewater Acoustics,raising,Raising a round,Funding and fundraising,yes,solved,Raising a Series A from US and Canadian investors,2026-03
+F04,Desmond Achebe,Brinewater Acoustics,hiring,Hiring,Talent and team,yes,replied,"Hiring and ramping a first salesperson, after being a startup's first sales hire",2026-08
+F05,Leila Rahimi,Ferrybill,hiring,Hiring,Talent and team,yes,solved,Hiring the first five salespeople,2026-04
+F05,Leila Rahimi,Ferrybill,cashflow,Cash flow and runway,Funding and fundraising,yes,solved,Late payments from customers squeezing payroll,2026-07
+F05,Leila Rahimi,Ferrybill,setting-price,Setting a price,Pricing and packaging,yes,tapped,Raising prices on existing customers,2026-09
+F06,Colm Byrne,Ferrybill,choosing-tools,"Choosing tools (HR, CRM and so on)",Product and tech,no,solved,Switching HR and payroll platforms at 20 staff,2026-06
+F07,Jordan Gallant,Spatwell,partnerships,Partnerships and channels,Partnerships and collaborations,yes,tapped,Selling to farmers through a co-op,2026-08
+F08,Anjali Raman,Wardline Health,b2b-enterprise,B2B and enterprise sales,Sales,yes,solved,Getting through a provincial health authority procurement,2026-05
+F09,Owen MacIsaac,Gritmark,b2b-enterprise,B2B and enterprise sales,Sales,yes,tapped,How construction firms buy software,2026-09
+F09,Owen MacIsaac,Gritmark,finding-interviews,Finding people to interview,Customer discovery and market validation,yes,tapped,Interviewing 20 contractors about how they quote jobs,2026-10
+F10,Luc Thibodeau,Ember North,b2b-enterprise,B2B and enterprise sales,Sales,yes,solved,Selling to a utility through a 12-month procurement,2026-04
+F10,Luc Thibodeau,Ember North,cashflow,Cash flow and runway,Funding and fundraising,yes,tapped,Bridging cash between large equipment orders,2026-09
+F11,Grace Oduya,Pebblepath Learning,launch,Launching and getting noticed,Marketing,yes,solved,Building a waitlist of 3000 parents before launch,2026-03
+F11,Grace Oduya,Pebblepath Learning,content-social,Content and social,Marketing,yes,tapped,Selling to parents online,2026-08
+F12,Rosalie Cormier,Briny Kitchen,partnerships,Partnerships and channels,Partnerships and collaborations,yes,replied,Getting into regional grocery chains,2026-07
+F13,Arjun Sethi,Gullwing Robotics,building-product,Building the product,Product and tech,no,solved,Building a hardware prototype with a local machine shop,2026-05
+F13,Arjun Sethi,Gullwing Robotics,grants,Grants and non-dilutive funding,Funding and fundraising,yes,replied,IRAP funding for a hardware prototype,2026-09
+F14,Tomasz Nowak,Crewlight,plans-tiers,Plans and tiers,Pricing and packaging,yes,solved,Moving customers from monthly to annual contracts,2026-06
+F14,Tomasz Nowak,Crewlight,cofounder,Co-founders and a first technical hire,Talent and team,yes,solved,Bringing on a technical co-founder after starting alone,2026-02
+F14,Tomasz Nowak,Crewlight,contracts,Contracts and customer terms,Legal and IP,no,tapped,Annual contract terms with care homes,2026-09
+F15,Leah Morin,Grantwright,grants,Grants and non-dilutive funding,Funding and fundraising,yes,solved,Writing over 40 grant applications including IRAP and SR&ED,2026-04
+F15,Leah Morin,Grantwright,ai-in-product,Using AI in the product,Product and tech,no,tapped,Keeping AI-drafted text accurate,2026-10
+F16,Siobhan Walsh,Ebbline Data,b2b-enterprise,B2B and enterprise sales,Sales,yes,tapped,Selling to engineering firms,2026-08
+F17,Felix Arsenault,Ashgrove Materials,job-and-startup,Balancing a job and the startup,Founder life,no,solved,Leaving a corporate engineering job to start a company,2026-01
+F17,Felix Arsenault,Ashgrove Materials,tech-solutions,Technical solutions,Product and tech,no,tapped,Engineering and materials testing,2026-09
+F18,Imani Brooks,Quietwell,ideal-customer,Defining your ideal customer,Customer discovery and market validation,yes,tapped,"How hospitals and nurses really work, after ten years as an ER nurse",2026-09
+F19,Kiran Desai,Claimsmith AI,raising,Raising a round,Funding and fundraising,yes,solved,Closing a seed round in six weeks,2026-05
+F19,Kiran Desai,Claimsmith AI,security-compliance,Security and compliance,Product and tech,no,replied,SOC 2 and security questionnaires,2026-08
+F19,Kiran Desai,Claimsmith AI,large-customer-pricing,Pricing for large or multi-site customers,Pricing and packaging,yes,tapped,Pricing a first enterprise contract with a national insurer,2026-10
+F20,Josie Langille,Bramblecove,launch,Launching and getting noticed,Marketing,yes,solved,Running a Kickstarter that raised $40k,2026-02
+F21,Ewan Reid,Haulsight,pilot-to-paid,Turning a pilot into paid,Sales,yes,solved,Running a paid pilot with a large fishing company,2026-06
+F22,Sofia Martel,Loomstack,incorporation-equity,Incorporation and equity,Legal and IP,no,solved,Setting up a US entity and US sales tax,2026-05
+F22,Sofia Martel,Loomstack,large-customer-pricing,Pricing for large or multi-site customers,Pricing and packaging,yes,solved,Pricing for brewery groups with several sites,2026-07
+F23,Mateo Ruiz,Hollowtree Games,launch,Launching and getting noticed,Marketing,yes,solved,Shipping two games on Steam,2026-03
+F23,Mateo Ruiz,Hollowtree Games,positioning,Positioning and messaging,Marketing,yes,tapped,Describing a learning game in one line for a store page,2026-09
+F24,Amara Nwosu,Tuckaway,ads,Ads and paid channels,Marketing,yes,solved,Growing an app to 50k downloads on a small budget with paid social,2026-06
+F25,May Fontaine,Relay,first-customer,First paying customer,Sales,yes,solved,Getting a first hospital ward to pay,2026-07

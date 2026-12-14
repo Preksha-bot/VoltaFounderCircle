@@ -1,0 +1,26 @@
+﻿founder_id,name,company_id,company,role,what_the_company_does,stage,team_size,location,teammates,email,source
+F01,Ana Lund,C01,Plinthly,Co-founder and CEO,Booking and patient notes software for physio clinics,Early revenue,4,Halifax,Theo Marchand; Priya Nair; Marc Doucette,ana.lund@plinthly.example,reference pack
+F02,Theo Marchand,C01,Plinthly,Co-founder and CTO,Booking and patient notes software for physio clinics,Early revenue,4,Halifax,Ana Lund; Priya Nair; Marc Doucette,theo.marchand@plinthly.example,reference pack
+F03,Mira Kowalczyk,C02,Brinewater Acoustics,CEO,Underwater noise monitoring for offshore wind farms and ports,Series A,34,Halifax,Desmond Achebe; Hannah Whitlock,mira.kowalczyk@brinewater.example,reference pack
+F04,Desmond Achebe,C02,Brinewater Acoustics,Head of Sales,Underwater noise monitoring for offshore wind farms and ports,Series A,34,Halifax,Mira Kowalczyk; Hannah Whitlock,desmond.achebe@brinewater.example,reference pack
+F05,Leila Rahimi,C03,Ferrybill,Co-founder and CEO,Invoicing and payments software for trades contractors,Growing,22,Halifax,Colm Byrne; Tariq Hassan,leila.rahimi@ferrybill.example,reference pack
+F06,Colm Byrne,C03,Ferrybill,Head of People and Operations,Invoicing and payments software for trades contractors,Growing,22,Halifax,Leila Rahimi; Tariq Hassan,colm.byrne@ferrybill.example,reference pack
+F07,Jordan Gallant,C04,Spatwell,Founder and CEO,Underwater cameras that track oyster and mussel growth for farmers,Early revenue,3,Charlottetown,Elsie Poirier; Nate Ward,jordan.gallant@spatwell.example,reference pack
+F08,Anjali Raman,C05,Wardline Health,Co-founder and COO,Remote monitoring for home-care nurses and their patients,Growing,14,Halifax,Sam Okafor,anjali.raman@wardlinehealth.example,reference pack
+F09,Owen MacIsaac,C06,Gritmark,Founder,AI that writes job quotes for small construction contractors,Idea,1,Halifax,,owen.macisaac@gritmark.example,reference pack
+F10,Luc Thibodeau,C07,Ember North,CEO,Heat recovery systems that cut energy use in fish plants,Growing,12,Moncton,Renée Gauthier,luc.thibodeau@embernorth.example,reference pack
+F11,Grace Oduya,C08,Pebblepath Learning,Co-founder and CEO,Reading practice app for kids in grades 1 to 3,Early revenue,5,Halifax,Ben Carver,grace.oduya@pebblepath.example,reference pack
+F12,Rosalie Cormier,C09,Briny Kitchen,Founder and CEO,Ready-to-eat seafood chowders sold in grocery stores,Growing,9,Halifax,Dana Whynot,rosalie.cormier@brinykitchen.example,reference pack
+F13,Arjun Sethi,C10,Gullwing Robotics,Co-founder and CTO,Robots that clean ship hulls in port,Pre-revenue,6,Halifax,Maeve Sullivan,arjun.sethi@gullwingrobotics.example,reference pack
+F14,Tomasz Nowak,C11,Crewlight,CEO,Shift scheduling software for long-term care homes,Early revenue,7,Halifax,Irene Chau,tomasz.nowak@crewlight.example,reference pack
+F15,Leah Morin,C12,Grantwright,Founder and CEO,AI that drafts and tracks grant applications for nonprofits,Early revenue,3,Halifax,Jonah Pike,leah@grantwright.example,reference pack
+F16,Siobhan Walsh,C13,Ebbline Data,Co-founder and Head of Sales,Wave and current data for marine construction firms,Early revenue,2,St. John's,Declan Hayes,siobhan.walsh@ebblinedata.example,reference pack
+F17,Felix Arsenault,C14,Ashgrove Materials,Co-founder and CEO,Lower-carbon concrete mixes for precast plants,Pre-revenue,2,Fredericton,Nora Bellamy,felix.arsenault@ashgrove.example,reference pack
+F18,Imani Brooks,C15,Quietwell,Founder,Sleep coaching app for nurses and other shift workers,Pre-revenue,1,Halifax,,imani.brooks@quietwell.example,reference pack
+F19,Kiran Desai,C16,Claimsmith AI,Co-founder and CEO,AI that drafts insurance claim summaries for adjusters,Post-seed,8,Halifax,Lena Fischer,kiran.desai@claimsmith.example,reference pack
+F20,Josie Langille,C17,Bramblecove,Founder and CEO,Wild blueberry snacks and juices,Early revenue,1,Halifax,,josie.langille@bramblecove.example,reference pack
+F21,Ewan Reid,C18,Haulsight,Co-founder and CEO,Camera-based catch logging for fishing boats,Pre-revenue,2,Halifax,Callum Fraser,ewan.reid@haulsight.example,reference pack
+F22,Sofia Martel,C19,Loomstack,COO,Inventory and compliance software for craft breweries and distilleries,Growing,11,Halifax,Greg Tanaka,sofia.martel@loomstack.example,reference pack
+F23,Mateo Ruiz,C20,Hollowtree Games,Founder and CEO,Learning games for high school science,Early revenue,5,Halifax,Vik Anand,mateo.ruiz@hollowtree.example,reference pack
+F24,Amara Nwosu,C21,Tuckaway,Head of Growth,Allowance and savings app for kids and parents,Early revenue,5,Halifax,Paul Lindqvist,amara.nwosu@tuckaway.example,reference pack
+F25,May Fontaine,C22,Relay,Founder and CEO,Shift handover notes app for hospital wards,Early revenue,4,Halifax,Will Sharpe,may.fontaine@relayhandover.example,new: name and company are everyday words

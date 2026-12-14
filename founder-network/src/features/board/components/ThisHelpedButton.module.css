@@ -1,0 +1,54 @@
+/*
+ * ThisHelpedButton: the size and outline of a small secondary button, with the number of
+ * founders in a badge after the words. Pressed, the thumb is filled in, the outline goes dark and
+ * the words go bold, so the state does not rest on colour alone (aria-pressed says it too).
+ */
+
+.button {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-1h);
+  min-height: max(var(--control-height-sm), var(--target-min));
+  padding: var(--space-1) var(--space-3);
+  border: var(--border-hairline) solid var(--color-border);
+  border-radius: var(--radius-sm);
+  background: var(--color-surface);
+  box-shadow: var(--shadow-sm);
+  color: var(--color-text);
+  font-size: var(--font-size-sm);
+  font-weight: var(--font-weight-medium);
+  line-height: var(--line-height-tight);
+  cursor: pointer;
+  transition:
+    background var(--duration-fast),
+    border-color var(--duration-fast);
+}
+
+.button:hover {
+  background: var(--color-surface-soft);
+}
+
+.button[aria-pressed='true'] {
+  border-color: var(--color-primary);
+  background: var(--color-surface-soft);
+  font-weight: var(--font-weight-semibold);
+}
+
+.button[aria-pressed='true'] svg {
+  fill: currentColor;
+}
+
+.count {
+  padding: 0 var(--space-1h);
+  border-radius: var(--radius-pill);
+  background: var(--color-surface-active);
+  font-size: var(--font-size-xs);
+  font-variant-numeric: tabular-nums;
+  font-weight: var(--font-weight-semibold);
+  line-height: var(--space-4);
+}
+
+.button[aria-pressed='true'] .count {
+  background: var(--color-primary);
+  color: var(--color-on-primary);
+}

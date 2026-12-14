@@ -1,0 +1,40 @@
+﻿broad_topic,in_starting_list,topic,topic_name,example
+Customer discovery and market validation,yes,finding-interviews,Finding people to interview,Getting the right people to say yes to a conversation
+Customer discovery and market validation,yes,ideal-customer,Defining your ideal customer,Choosing who it is really for
+Customer discovery and market validation,yes,right-problem,Is this the right problem?,Checking the problem is real before building more
+Customer discovery and market validation,yes,growth-experiments,Running growth experiments,"Small tests: one channel, one message, one result"
+Sales,yes,first-customer,First paying customer,Getting someone to pay you for the first time
+Sales,yes,pilot-to-paid,Turning a pilot into paid,A free pilot or trial that needs to become a contract
+Sales,yes,finding-customers,Finding customers and leads,Knowing where the next ten customers come from
+Sales,yes,b2b-enterprise,B2B and enterprise sales,"Procurement, security reviews and long sales cycles"
+Sales,yes,sales-process,Sales process and closing,"Demos go well, then the deal stalls"
+Sales,yes,retention,Keeping customers,Customers who sign up and then drift away
+Marketing,yes,positioning,Positioning and messaging,Saying what you do in one line people can repeat
+Marketing,yes,ads,Ads and paid channels,"What to spend, where, and whether it's working"
+Marketing,yes,content-social,Content and social,"Posting, newsletters and building an audience"
+Marketing,yes,launch,Launching and getting noticed,Getting the word out for a launch or a new market
+Pricing and packaging,yes,setting-price,Setting a price,Working out what to charge
+Pricing and packaging,yes,plans-tiers,Plans and tiers,"Free or paid, monthly or annual"
+Pricing and packaging,yes,large-customer-pricing,Pricing for large or multi-site customers,Quoting a customer with many locations or seats
+Talent and team,yes,hiring,Hiring,"Your first hires, and how to pay them"
+Talent and team,yes,cofounder,Co-founders and a first technical hire,"Finding one, or working things out with the one you have"
+Talent and team,yes,letting-go,Managing or letting people go,A hard conversation you haven't had before
+Talent and team,yes,remote-team,Remote and distributed teams,Working well when nobody is in the same room
+Funding and fundraising,yes,grants,Grants and non-dilutive funding,"Finding, writing and waiting on grants"
+Funding and fundraising,yes,raising,Raising a round,"Investors, the pitch and timing"
+Funding and fundraising,yes,revenue-or-investment,Revenue first or investment first,Investors want customers; customers want you funded
+Funding and fundraising,yes,cashflow,Cash flow and runway,"Months of runway, late payments, making payroll"
+Partnerships and collaborations,yes,partnerships,Partnerships and channels,"Selling through resellers, distributors or partners"
+Product and tech,no,building-product,Building the product,"What to build next, and how small the first version can be"
+Product and tech,no,tech-solutions,Technical solutions,"Architecture, integrations, a technical problem you can't crack"
+Product and tech,no,choosing-tools,"Choosing tools (HR, CRM and so on)",Picking the software you run the company on
+Product and tech,no,security-compliance,Security and compliance,"Security questionnaires, privacy rules, certifications"
+Product and tech,no,ai-in-product,Using AI in the product,"Where AI helps, what it costs, and when it gets things wrong"
+Legal and IP,no,ip,Protecting IP,"Patents, ownership, and IP before or after the first sale"
+Legal and IP,no,contracts,Contracts and customer terms,"What to sign, and what to push back on"
+Legal and IP,no,incorporation-equity,Incorporation and equity,"Shares, vesting and who owns what"
+Founder life,no,time-focus,Time and focus,"Too many things, not enough hours"
+Founder life,no,personal-family,Personal or family pressure,Life outside the company pulling the other way
+Founder life,no,job-and-startup,Balancing a job and the startup,Building on evenings and weekends
+Founder life,no,wellbeing,Wellbeing and feeling alone in it,"Tired, stressed, or carrying it by yourself"
+Something else,catch-all,other,Something else,Fits none of the topics above

@@ -1,0 +1,87 @@
+/*
+ * Tabs: the Founder OS's segmented strip. Grey track, the current tab white with a shadow and
+ * heavier type. On a narrow screen the tabs share the full width and a long label wraps onto
+ * two lines, so nothing is cut off at 360px; the strip scrolls sideways only as a last resort.
+ */
+
+.tabs {
+  max-width: 100%;
+}
+
+.strip {
+  display: flex;
+  gap: 2px;
+  max-width: 100%;
+  padding: 3px;
+  overflow-x: auto;
+  border-radius: var(--radius-md);
+  background: var(--color-surface-soft);
+}
+
+.item {
+  display: flex;
+  flex: 1 1 auto;
+  min-width: 0;
+}
+
+.tab {
+  display: inline-flex;
+  flex: 1;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-1h);
+  min-height: max(var(--control-height-tab), var(--target-min));
+  padding: var(--space-1) var(--space-2);
+  border-radius: var(--radius-sm);
+  color: var(--color-text-muted);
+  font-size: var(--font-size-sm);
+  font-weight: var(--font-weight-medium);
+  line-height: var(--line-height-tight);
+  text-align: center;
+  text-decoration: none;
+}
+
+.tab:hover {
+  color: var(--color-text);
+}
+
+.tab:focus-visible {
+  /* The strip clips anything outside it, so the outline is drawn inside the tab. */
+  outline-offset: -2px;
+}
+
+.current {
+  background: var(--color-surface);
+  box-shadow: var(--shadow-sm);
+  color: var(--color-text);
+  font-weight: var(--font-weight-semibold);
+}
+
+.count {
+  flex: none;
+  padding: 0 var(--space-1h);
+  border-radius: var(--radius-pill);
+  background: var(--color-primary);
+  color: var(--color-on-primary);
+  font-size: var(--font-size-2xs);
+  font-variant-numeric: tabular-nums;
+  font-weight: var(--font-weight-semibold);
+  line-height: var(--space-4);
+}
+
+@media (min-width: 760px) {
+  .strip {
+    /* Hug the tabs instead of filling the row. */
+    display: inline-flex;
+    vertical-align: top;
+  }
+
+  .item {
+    flex: none;
+  }
+
+  .tab {
+    padding: 0 var(--space-3);
+    white-space: nowrap;
+  }
+}

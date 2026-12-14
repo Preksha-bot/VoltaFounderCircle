@@ -1,0 +1,15 @@
+/*
+ * CopyButton: the button, then its result message on the same line when there is room.
+ */
+
+.copy {
+  display: inline-flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-2);
+}
+
+.result {
+  color: var(--color-text-muted);
+  font-size: var(--font-size-xs);
+}

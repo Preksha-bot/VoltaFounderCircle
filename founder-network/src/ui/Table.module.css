@@ -1,0 +1,61 @@
+/*
+ * Table: the Founder OS's staff table. 13px cells, a muted 12px header on grey, hairline rows,
+ * a rounded frame.
+ */
+
+.frame {
+  max-width: 100%;
+  overflow-x: auto;
+  border: var(--border-hairline) solid var(--color-border);
+  border-radius: var(--radius-lg);
+  background: var(--color-surface);
+}
+
+.table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: var(--font-size-sm);
+}
+
+.caption {
+  padding: var(--space-2h) var(--space-3);
+  font-weight: var(--font-weight-semibold);
+  text-align: start;
+}
+
+.table th,
+.table td {
+  padding: var(--space-2h) var(--space-3);
+  vertical-align: top;
+}
+
+.table thead th {
+  border-bottom: var(--border-hairline) solid var(--color-border);
+  background: var(--color-surface-quiet);
+  color: var(--color-text-muted);
+  font-size: var(--font-size-xs);
+  font-weight: var(--font-weight-medium);
+  white-space: nowrap;
+}
+
+.table tbody th {
+  font-weight: var(--font-weight-medium);
+}
+
+.table tbody tr + tr > * {
+  border-top: var(--border-hairline) solid var(--color-border);
+}
+
+.start {
+  text-align: start;
+}
+
+.end {
+  font-variant-numeric: tabular-nums;
+  text-align: end;
+}
+
+.empty {
+  color: var(--color-text-muted);
+  text-align: center;
+}

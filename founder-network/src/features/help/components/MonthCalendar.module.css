@@ -1,0 +1,79 @@
+/*
+ * The month calendar of the time picker: a caption between two arrow buttons, then a grid of
+ * seven equal columns, Monday first. It fits a 360px-wide screen: the columns share the width.
+ * Today has a ring and bold figures; the picked day is filled, bold and underlined, so neither
+ * rests on colour alone.
+ */
+
+.calendar {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+}
+
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-2);
+}
+
+.caption {
+  font-size: var(--font-size-md);
+  font-weight: var(--font-weight-semibold);
+}
+
+.grid {
+  width: 100%;
+  border-collapse: collapse;
+  table-layout: fixed;
+}
+
+.weekday {
+  padding-block: var(--space-1);
+  color: var(--color-text-muted);
+  font-size: var(--font-size-xs);
+  font-weight: var(--font-weight-medium);
+  text-align: center;
+}
+
+.cell {
+  padding: 0;
+  text-align: center;
+}
+
+.day {
+  width: 100%;
+  min-width: 0;
+  min-height: max(var(--control-height-sm), var(--target-min));
+  border: var(--border-hairline) solid transparent;
+  border-radius: var(--radius-sm);
+  background: transparent;
+  color: var(--color-text);
+  font-size: var(--font-size-sm);
+  font-variant-numeric: tabular-nums;
+  cursor: pointer;
+}
+
+.day:hover:not(:disabled) {
+  background: var(--color-surface-soft);
+}
+
+.day[aria-current='date'] {
+  border-color: var(--color-border-hover);
+  font-weight: var(--font-weight-semibold);
+}
+
+.day[aria-pressed='true'] {
+  border-color: var(--color-primary);
+  background: var(--color-primary);
+  color: var(--color-on-primary);
+  font-weight: var(--font-weight-semibold);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.day:disabled {
+  opacity: var(--opacity-disabled);
+  cursor: not-allowed;
+}

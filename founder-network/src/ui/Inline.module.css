@@ -1,0 +1,52 @@
+/*
+ * Inline: a row. Children may shrink, so text beside a button wraps instead of overflowing.
+ */
+
+.inline {
+  display: flex;
+  flex-direction: row;
+}
+
+.inline > * {
+  min-width: 0;
+}
+
+.wrap {
+  flex-wrap: wrap;
+}
+
+.grow > * {
+  flex: 1 1 10rem;
+}
+
+.align-start {
+  align-items: flex-start;
+}
+
+.align-center {
+  align-items: center;
+}
+
+.align-end {
+  align-items: flex-end;
+}
+
+.align-baseline {
+  align-items: baseline;
+}
+
+.justify-start {
+  justify-content: flex-start;
+}
+
+.justify-center {
+  justify-content: center;
+}
+
+.justify-end {
+  justify-content: flex-end;
+}
+
+.justify-between {
+  justify-content: space-between;
+}

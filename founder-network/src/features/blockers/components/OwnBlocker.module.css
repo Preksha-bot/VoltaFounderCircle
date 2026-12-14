@@ -1,0 +1,17 @@
+/*
+ * A founder's own blocker (ASSUMPTIONS B20; Preksha 11 Dec): its topic, its subtopic and who
+ * sees it are the top of the card, so they are written at the body size, bold and italic, in
+ * the main text colour, not as a small grey meta line.
+ *
+ * Used by the cards at the top of the network page (OwnBlockerCard) and by the top of the
+ * blocker's own page (MyBlockerPanel). Tokens only, from src/app/globals.css. The "›" inside
+ * keeps TopicLabel's own muted colour.
+ */
+
+.topLine {
+  color: var(--color-text);
+  font-size: var(--font-size-md);
+  font-style: italic;
+  font-weight: var(--font-weight-bold);
+  overflow-wrap: break-word;
+}

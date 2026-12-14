@@ -1,0 +1,11 @@
+/*
+ * The Founders Circle's section of the Settings page (connection C9).
+ *
+ * The section is the target of `/settings#founder-network`, the address the weekly email's
+ * "Choose what's in this email" link opens (H5). The margin keeps its heading clear of the
+ * host's top bar when the page scrolls to it.
+ */
+
+.section {
+  scroll-margin-top: calc(var(--layout-topbar) + var(--space-4));
+}

@@ -1,0 +1,80 @@
+/*
+ * Field, and the shared look of the three text controls (TextInput, TextArea, Select), which
+ * use the `.control` class below.
+ */
+
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-1h);
+  min-width: 0;
+}
+
+.label {
+  font-size: var(--font-size-md);
+  font-weight: var(--font-weight-semibold);
+}
+
+.optional {
+  color: var(--color-text-faint);
+  font-size: var(--font-size-xs);
+  font-weight: var(--font-weight-regular);
+}
+
+.hint {
+  color: var(--color-text-muted);
+  font-size: var(--font-size-xs);
+}
+
+.footnote {
+  align-self: flex-end;
+  color: var(--color-text-muted);
+  font-size: var(--font-size-xs);
+  font-variant-numeric: tabular-nums;
+}
+
+.error {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--space-1h);
+  color: var(--color-danger-text);
+  font-size: var(--font-size-xs);
+}
+
+/* The control */
+
+.control {
+  display: block;
+  width: 100%;
+  min-height: max(var(--control-height-input), var(--target-min));
+  padding: var(--space-2) var(--space-3);
+  border: var(--border-hairline) solid var(--color-border);
+  border-radius: var(--radius-md);
+  background: var(--color-surface);
+  box-shadow: var(--shadow-sm);
+  font-size: var(--font-size-control);
+  line-height: var(--line-height-body);
+}
+
+.control:hover:not(:disabled) {
+  border-color: var(--color-border-hover);
+}
+
+.control:focus-visible {
+  border-color: var(--color-border-hover);
+  box-shadow: 0 0 0 3px var(--color-focus-ring);
+}
+
+.control:disabled {
+  opacity: var(--opacity-disabled);
+  cursor: not-allowed;
+}
+
+.control[aria-invalid='true'] {
+  border-color: var(--color-danger);
+}
+
+.textarea {
+  min-height: var(--control-height-textarea);
+  resize: vertical;
+}

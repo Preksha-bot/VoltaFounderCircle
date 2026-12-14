@@ -1,0 +1,24 @@
+/*
+ * EmptyState: the Founder OS's dashed, centred box.
+ */
+
+.empty {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--space-1);
+  padding: var(--space-9) var(--space-5);
+  border: var(--border-hairline) dashed var(--color-border-strong);
+  border-radius: var(--radius-xl);
+  color: var(--color-text-muted);
+  text-align: center;
+}
+
+.title {
+  color: var(--color-text);
+  font-weight: var(--font-weight-semibold);
+}
+
+.action {
+  margin-top: var(--space-3);
+}

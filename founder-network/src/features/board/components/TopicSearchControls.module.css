@@ -1,0 +1,16 @@
+/*
+ * TopicSearchControls: the search box and the Topic and Subtopic lists. One under another on a
+ * narrow screen; on one line from 760px, the box twice as wide as each list.
+ */
+
+.form {
+  display: grid;
+  gap: var(--space-3);
+}
+
+@media (min-width: 760px) {
+  .form {
+    grid-template-columns: minmax(0, 2fr) minmax(0, 1fr) minmax(0, 1fr);
+    align-items: end;
+  }
+}

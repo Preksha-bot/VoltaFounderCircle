@@ -1,0 +1,103 @@
+/*
+ * STAND-IN. The inside of the stand-in Founder OS's sidebar (spec 09 Part B, "Page shell"): the
+ * "OS" head, menu rows 32px high with an icon and a label, the current row on a grey ground in
+ * medium weight, and the foot with "Sign out".
+ *
+ * The shell stays quiet: greys and hairlines only, so it never competes with the page.
+ */
+
+.head {
+  padding: var(--space-3h) var(--space-4) var(--space-2h);
+  font-size: var(--font-size-md);
+  font-weight: var(--font-weight-semibold);
+}
+
+.menu {
+  padding: 0 var(--space-2);
+}
+
+.rows {
+  display: flex;
+  flex-direction: column;
+  gap: calc(var(--space-1) / 2);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+/*
+ * The Founders Circle's row, last in the list: a little space and a hairline above it, so it
+ * reads as apart from the OS's own rows (Preksha, 11 Dec).
+ */
+.apart {
+  margin-top: var(--space-2);
+  padding-top: var(--space-2);
+  border-top: var(--border-hairline) solid var(--color-border);
+}
+
+/* One row: a link, or an inert row for a page of the OS that is not here. */
+
+.row,
+.inertRow {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  min-height: max(var(--control-height-sm), var(--target-min));
+  padding: 0 var(--space-2);
+  border-radius: var(--radius-sm);
+  font-size: var(--font-size-md);
+  font-weight: var(--font-weight-regular);
+  text-decoration: none;
+}
+
+.row {
+  color: var(--color-text);
+}
+
+.row:hover {
+  background: var(--color-surface-hover);
+}
+
+/* The current page: a grey ground AND a heavier weight, so the mark is not colour alone. */
+.row[aria-current='page'] {
+  background: var(--color-surface-active);
+  font-weight: var(--font-weight-medium);
+}
+
+.inertRow {
+  color: var(--color-text-faint);
+  cursor: default;
+}
+
+.label {
+  flex: 1;
+  min-width: 0;
+}
+
+/* The foot: who is signed in, and "Sign out". */
+
+.foot {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+  margin-top: auto;
+  padding: var(--space-3);
+  border-top: var(--border-hairline) solid var(--color-border);
+}
+
+.person {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  padding: 0 var(--space-1);
+}
+
+.personName {
+  font-size: var(--font-size-sm);
+  font-weight: var(--font-weight-medium);
+}
+
+.personAccount {
+  color: var(--color-text-muted);
+  font-size: var(--font-size-xs);
+}

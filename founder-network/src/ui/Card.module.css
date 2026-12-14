@@ -1,0 +1,63 @@
+/*
+ * Card: white with a hairline and a soft shadow. Padding tightens on a narrow screen.
+ */
+
+.card {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3h);
+  min-width: 0;
+  border: var(--border-hairline) solid var(--color-border);
+  background: var(--color-surface);
+  box-shadow: var(--shadow-sm);
+}
+
+.section {
+  padding: var(--space-4);
+  border-radius: var(--radius-xl);
+}
+
+.item {
+  padding: var(--space-3h) var(--space-4);
+  border-radius: var(--radius-lg);
+}
+
+.quiet {
+  padding: var(--space-3h) var(--space-4);
+  border-radius: var(--radius-xl);
+  background: var(--color-surface-quiet);
+  box-shadow: none;
+}
+
+.header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: var(--space-3);
+}
+
+.heading {
+  min-width: 0;
+  font-size: var(--font-size-xl);
+  font-weight: var(--font-weight-semibold);
+  line-height: var(--line-height-tight);
+}
+
+.actions {
+  flex: none;
+}
+
+.body {
+  min-width: 0;
+}
+
+.footer {
+  padding-top: var(--space-3h);
+  border-top: var(--border-hairline) solid var(--color-border);
+}
+
+@media (min-width: 760px) {
+  .section {
+    padding: var(--space-5) var(--space-6);
+  }
+}

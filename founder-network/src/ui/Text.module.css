@@ -1,0 +1,59 @@
+/*
+ * Text: size, tone and weight by class.
+ */
+
+.text {
+  overflow-wrap: break-word;
+}
+
+.preserve {
+  white-space: pre-wrap;
+}
+
+.size-xs {
+  font-size: var(--font-size-xs);
+}
+
+.size-sm {
+  font-size: var(--font-size-sm);
+}
+
+.size-md {
+  font-size: var(--font-size-md);
+}
+
+.size-lg {
+  font-size: var(--font-size-lg);
+}
+
+.size-xl {
+  font-size: var(--font-size-2xl);
+}
+
+.tone-default {
+  color: var(--color-text);
+}
+
+.tone-soft {
+  color: var(--color-text-soft);
+}
+
+.tone-muted {
+  color: var(--color-text-muted);
+}
+
+.tone-faint {
+  color: var(--color-text-faint);
+}
+
+.weight-regular {
+  font-weight: var(--font-weight-regular);
+}
+
+.weight-medium {
+  font-weight: var(--font-weight-medium);
+}
+
+.weight-semibold {
+  font-weight: var(--font-weight-semibold);
+}

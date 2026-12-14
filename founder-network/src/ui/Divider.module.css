@@ -1,0 +1,10 @@
+/*
+ * Divider: one hairline, full width.
+ */
+
+.divider {
+  width: 100%;
+  height: 0;
+  border: 0;
+  border-top: var(--border-hairline) solid var(--color-border);
+}

@@ -1,0 +1,6 @@
+<!-- PROTOTYPE ONLY: a made-up logo for the Founder directory sample data. No real company. -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <rect width="64" height="64" rx="14" fill="#2f6b3a"/>
+  <path d="M8 14h48M8 22h36M8 50h22M8 56h40" stroke="#9ddca8" stroke-width="3" stroke-linecap="round" opacity="0.6"/>
+  <text x="32" y="40" text-anchor="middle" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="19" font-weight="700" fill="#ffffff">ED</text>
+</svg>

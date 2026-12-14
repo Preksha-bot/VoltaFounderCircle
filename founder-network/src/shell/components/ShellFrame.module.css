@@ -1,0 +1,191 @@
+/*
+ * STAND-IN. The frame of the stand-in Founder OS (spec 09 Part B, "Page shell"): a 208px sidebar
+ * beside the page, a 48px top bar, and a content pane that is the only part that scrolls. Under
+ * 760px the sidebar is a 232px drawer over the page and starts closed.
+ *
+ * Mobile-first: the rules outside a media query are the narrow layout.
+ */
+
+.frame {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  grid-template-rows: var(--layout-topbar) minmax(0, 1fr);
+  grid-template-areas:
+    'topbar'
+    'content';
+  height: 100dvh;
+  background: var(--color-surface);
+}
+
+/* The skip link: out of sight until the keyboard reaches it. */
+
+.skipLink {
+  position: absolute;
+  top: var(--space-2);
+  left: var(--space-2);
+  z-index: 30;
+  padding: var(--space-2) var(--space-3);
+  border: var(--border-hairline) solid var(--color-border);
+  border-radius: var(--radius-md);
+  background: var(--color-surface);
+  box-shadow: var(--shadow-lg);
+  transform: translateY(-200%);
+}
+
+.skipLink:focus {
+  transform: none;
+}
+
+/* The top bar */
+
+.topBar {
+  grid-area: topbar;
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  min-width: 0;
+  padding: 0 var(--space-4);
+  border-bottom: var(--border-hairline) solid var(--color-border);
+  background: var(--color-surface);
+}
+
+.menuButton {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex: none;
+  width: max(var(--control-height-sm), var(--target-min));
+  height: max(var(--control-height-sm), var(--target-min));
+  max-height: calc(var(--layout-topbar) - var(--space-1));
+  padding: 0;
+  border: 0;
+  border-radius: var(--radius-sm);
+  background: transparent;
+  color: var(--color-text-muted);
+}
+
+.menuButton:hover {
+  background: var(--color-surface-hover);
+  color: var(--color-text);
+}
+
+.wideOnly {
+  display: none;
+}
+
+.separator {
+  flex: none;
+  width: var(--border-hairline);
+  height: var(--space-4);
+  background: var(--color-border);
+}
+
+.pageName {
+  min-width: 0;
+  overflow: hidden;
+  font-size: var(--font-size-md);
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.account {
+  display: flex;
+  flex: none;
+  max-width: 50%;
+  margin-left: auto;
+}
+
+/* The sidebar: a drawer under 760px, a column beside the page above it. */
+
+.sidebar {
+  display: none;
+  flex-direction: column;
+  overflow-y: auto;
+  border-right: var(--border-hairline) solid var(--color-border);
+  background: var(--color-surface-quiet);
+}
+
+.frame[data-drawer-open='true'] .sidebar {
+  position: fixed;
+  top: var(--layout-topbar);
+  bottom: 0;
+  left: 0;
+  z-index: 20;
+  display: flex;
+  width: var(--layout-sidebar-drawer);
+  max-width: 100%;
+  box-shadow: var(--shadow-lg);
+}
+
+.backdrop {
+  display: none;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  cursor: default;
+}
+
+.frame[data-drawer-open='true'] .backdrop {
+  position: fixed;
+  top: var(--layout-topbar);
+  right: 0;
+  bottom: 0;
+  left: 0;
+  z-index: 10;
+  display: block;
+}
+
+/* The content pane: the only part that scrolls. */
+
+.content {
+  grid-area: content;
+  min-width: 0;
+  overflow-y: auto;
+  background: var(--color-surface);
+}
+
+.content:focus {
+  outline: none;
+}
+
+@media (min-width: 760px) {
+  .frame {
+    grid-template-columns: var(--layout-sidebar) minmax(0, 1fr);
+    grid-template-areas:
+      'sidebar topbar'
+      'sidebar content';
+  }
+
+  .frame[data-collapsed='true'] {
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-areas:
+      'topbar'
+      'content';
+  }
+
+  .wideOnly {
+    display: inline-flex;
+  }
+
+  .narrowOnly {
+    display: none;
+  }
+
+  /* Wide screens ignore the drawer's state: the sidebar is a column, or collapsed. */
+  .sidebar,
+  .frame[data-drawer-open='true'] .sidebar {
+    position: static;
+    grid-area: sidebar;
+    display: flex;
+    width: auto;
+    box-shadow: none;
+  }
+
+  .frame[data-collapsed='true'] .sidebar {
+    display: none;
+  }
+
+  .frame[data-drawer-open='true'] .backdrop {
+    display: none;
+  }
+}

@@ -1,0 +1,60 @@
+/*
+ * DefinitionList: rows separated by hairlines. The name column is a fixed share on a wide
+ * screen and sits above the value on a narrow one.
+ */
+
+.list {
+  display: flex;
+  flex-direction: column;
+}
+
+.row {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-1);
+  padding-block: var(--space-2h);
+}
+
+.row + .row {
+  border-top: var(--border-hairline) solid var(--color-border);
+}
+
+.term {
+  color: var(--color-text-muted);
+  font-size: var(--font-size-sm);
+}
+
+.description {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-2) var(--space-3);
+  min-width: 0;
+}
+
+.value {
+  flex: 1 1 12rem;
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+.action {
+  flex: none;
+}
+
+@media (min-width: 760px) {
+  .row {
+    flex-direction: row;
+    align-items: baseline;
+    gap: var(--space-4);
+  }
+
+  .term {
+    flex: 0 0 30%;
+  }
+
+  .description {
+    flex: 1;
+  }
+}

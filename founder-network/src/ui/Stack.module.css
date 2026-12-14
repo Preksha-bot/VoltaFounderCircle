@@ -1,0 +1,28 @@
+/*
+ * Stack: a column. `min-width: 0` on children lets long text wrap instead of widening the page.
+ */
+
+.stack {
+  display: flex;
+  flex-direction: column;
+}
+
+.stack > * {
+  min-width: 0;
+}
+
+.stretch {
+  align-items: stretch;
+}
+
+.start {
+  align-items: flex-start;
+}
+
+.center {
+  align-items: center;
+}
+
+.end {
+  align-items: flex-end;
+}
